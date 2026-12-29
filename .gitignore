@@ -1,0 +1,11 @@
+# 公開するものだけを数え上げる（モデル・環境・ログ・問題文の入った明細は入れない）
+/*
+!/.gitignore
+!/README.md
+!/PLAN.md
+!/requirements/
+!/plugins/
+!/scripts/
+!/results/
+__pycache__/
+.DS_Store

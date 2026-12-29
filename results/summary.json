@@ -1,0 +1,266 @@
+{
+ "jamcqa": {
+  "questions": 2309,
+  "4.1-8b": {
+   "score": 51.7,
+   "low": 49.7,
+   "high": 53.8,
+   "official": 51.5,
+   "tokens_per_answer": 2914,
+   "no_answer_percent": 0.7,
+   "score_if_no_answer_is_wrong": 51.5
+  },
+  "4.2-8b": {
+   "score": 52.4,
+   "low": 50.4,
+   "high": 54.5,
+   "official": 52.1,
+   "tokens_per_answer": 3096,
+   "no_answer_percent": 0.0,
+   "score_if_no_answer_is_wrong": 52.4
+  },
+  "4.1-33b": {
+   "score": 57.0,
+   "low": 54.9,
+   "high": 59.1,
+   "official": 56.8,
+   "tokens_per_answer": 2166,
+   "no_answer_percent": 0.2,
+   "score_if_no_answer_is_wrong": 57.0
+  },
+  "4.2-8b - 4.1-8b": {
+   "diff": 0.7,
+   "low": -1.2,
+   "high": 2.6,
+   "win": 255,
+   "lose": 239,
+   "verdict": "差があるとは言えない"
+  },
+  "4.2-8b - 4.1-33b": {
+   "diff": -4.6,
+   "low": -6.7,
+   "high": -2.6,
+   "win": 237,
+   "lose": 343,
+   "verdict": "差がある"
+  },
+  "4.1-33b - 4.1-8b": {
+   "diff": 5.3,
+   "low": 3.3,
+   "high": 7.3,
+   "win": 340,
+   "lose": 218,
+   "verdict": "差がある"
+  }
+ },
+ "aime": {
+  "questions": 30,
+  "4.1-8b": {
+   "score": 55.0,
+   "low": 41.7,
+   "high": 68.3,
+   "official": 54.1,
+   "tokens_per_answer": 29434,
+   "no_answer_percent": 30.0,
+   "score_if_no_answer_is_wrong": 50.0
+  },
+  "4.2-8b": {
+   "score": 75.0,
+   "low": 60.0,
+   "high": 88.3,
+   "official": 77.7,
+   "tokens_per_answer": 16742,
+   "no_answer_percent": 0.0,
+   "score_if_no_answer_is_wrong": 75.0
+  },
+  "4.1-33b": {
+   "score": 81.7,
+   "low": 70.0,
+   "high": 91.7,
+   "official": 83.6,
+   "tokens_per_answer": 18237,
+   "no_answer_percent": 5.0,
+   "score_if_no_answer_is_wrong": 80.0
+  },
+  "4.2-8b - 4.1-8b": {
+   "diff": 20.0,
+   "low": 10.0,
+   "high": 31.7,
+   "win": 12,
+   "lose": 1,
+   "verdict": "差がある"
+  },
+  "4.2-8b - 4.1-33b": {
+   "diff": -6.7,
+   "low": -16.7,
+   "high": 1.7,
+   "win": 1,
+   "lose": 4,
+   "verdict": "差があるとは言えない"
+  },
+  "4.1-33b - 4.1-8b": {
+   "diff": 26.7,
+   "low": 16.7,
+   "high": 36.7,
+   "win": 15,
+   "lose": 0,
+   "verdict": "差がある"
+  }
+ },
+ "livecodebench": {
+  "questions": 60,
+  "4.1-8b": {
+   "score": 31.7,
+   "low": 20.0,
+   "high": 43.3,
+   "official": 35.7,
+   "tokens_per_answer": 33739,
+   "no_answer_percent": 40.0,
+   "score_if_no_answer_is_wrong": 31.7
+  },
+  "4.2-8b": {
+   "score": 61.7,
+   "low": 48.3,
+   "high": 73.3,
+   "official": 59.0,
+   "tokens_per_answer": 19647,
+   "no_answer_percent": 0.0,
+   "score_if_no_answer_is_wrong": 61.7
+  },
+  "4.1-33b": {
+   "score": 63.3,
+   "low": 51.7,
+   "high": 75.0,
+   "official": 57.1,
+   "tokens_per_answer": 24110,
+   "no_answer_percent": 20.0,
+   "score_if_no_answer_is_wrong": 61.7
+  },
+  "4.2-8b - 4.1-8b": {
+   "diff": 30.0,
+   "low": 18.3,
+   "high": 41.7,
+   "win": 18,
+   "lose": 0,
+   "verdict": "差がある"
+  },
+  "4.2-8b - 4.1-33b": {
+   "diff": -1.7,
+   "low": -11.7,
+   "high": 8.3,
+   "win": 5,
+   "lose": 6,
+   "verdict": "差があるとは言えない"
+  },
+  "4.1-33b - 4.1-8b": {
+   "diff": 31.7,
+   "low": 20.0,
+   "high": 43.3,
+   "win": 19,
+   "lose": 0,
+   "verdict": "差がある"
+  }
+ },
+ "mifeval_ja": {
+  "questions": 172,
+  "4.1-8b": {
+   "score": 73.0,
+   "low": 66.7,
+   "high": 79.1,
+   "official": 73.9,
+   "tokens_per_answer": 10265,
+   "no_answer_percent": 11.6,
+   "score_if_no_answer_is_wrong": 70.4
+  },
+  "4.2-8b": {
+   "score": 83.6,
+   "low": 78.3,
+   "high": 88.6,
+   "official": 85.4,
+   "tokens_per_answer": 4674,
+   "no_answer_percent": 0.6,
+   "score_if_no_answer_is_wrong": 83.6
+  },
+  "4.1-33b": {
+   "score": 78.3,
+   "low": 72.5,
+   "high": 83.8,
+   "official": 80.5,
+   "tokens_per_answer": 6637,
+   "no_answer_percent": 6.4,
+   "score_if_no_answer_is_wrong": 76.5
+  },
+  "4.2-8b - 4.1-8b": {
+   "diff": 10.6,
+   "low": 4.9,
+   "high": 16.5,
+   "win": 27,
+   "lose": 6,
+   "verdict": "差がある"
+  },
+  "4.2-8b - 4.1-33b": {
+   "diff": 5.3,
+   "low": 0.5,
+   "high": 9.9,
+   "win": 18,
+   "lose": 6,
+   "verdict": "差がある"
+  },
+  "4.1-33b - 4.1-8b": {
+   "diff": 5.3,
+   "low": 0.0,
+   "high": 10.7,
+   "win": 21,
+   "lose": 11,
+   "verdict": "差があるとは言えない"
+  }
+ },
+ "bfcl_multi_turn_base": {
+  "questions": 200,
+  "4.1-8b": {
+   "score": 54.0,
+   "low": 47.0,
+   "high": 61.0,
+   "tokens_per_question": 13897,
+   "endless_questions": 10
+  },
+  "4.2-8b": {
+   "score": 59.0,
+   "low": 52.0,
+   "high": 65.5,
+   "tokens_per_question": 13597,
+   "endless_questions": 0
+  },
+  "4.1-33b": {
+   "score": 61.0,
+   "low": 54.0,
+   "high": 67.5,
+   "tokens_per_question": 9337,
+   "endless_questions": 3
+  },
+  "4.2-8b - 4.1-8b": {
+   "diff": 5.0,
+   "low": -2.0,
+   "high": 12.0,
+   "win": 31,
+   "lose": 21,
+   "verdict": "差があるとは言えない"
+  },
+  "4.2-8b - 4.1-33b": {
+   "diff": -2.0,
+   "low": -8.5,
+   "high": 4.5,
+   "win": 21,
+   "lose": 25,
+   "verdict": "差があるとは言えない"
+  },
+  "4.1-33b - 4.1-8b": {
+   "diff": 7.0,
+   "low": -0.5,
+   "high": 14.5,
+   "win": 38,
+   "lose": 24,
+   "verdict": "差があるとは言えない"
+  }
+ }
+}
