@@ -143,3 +143,11 @@ scripts/repeat.sh 4.2-8b jamcqa 20 jamcqa-test-culture-00077  # 起動してあ�
 - ベンチマーク：[JamC-QA](https://huggingface.co/datasets/sbintuitions/JamC-QA)（SB Intuitions、CC BY-SA 4.0）、[AIME 2026](https://huggingface.co/datasets/MathArena/aime_2026)（MathArena）、[LiveCodeBench](https://livecodebench.github.io/)、[M-IFEval-Ja](https://huggingface.co/datasets/tokyotech-llm/M-IFEval-Ja)（Apache 2.0）、[BFCL V4](https://gorilla.cs.berkeley.edu/leaderboard.html)（Apache 2.0）
 
 AIME 2026 は非営利に限る条件（CC BY-NC-SA 4.0）で、LiveCodeBench は配ってよい条件がはっきりしないので、問題文はこのリポジトリに入れていません。
+
+## ライセンス
+
+このリポジトリは [MIT ライセンス](LICENSE)です。著作権表示とライセンスの文を残せば、仕事でも自由に使えます。ただし、次のものは別です。
+
+- [results/README.md](results/README.md) で引用した JamC-QA の問題文4つは、元のデータと同じ CC BY-SA 4.0 です。
+- `scripts/custom_tasks.py` と `scripts/bfcl_run.py` には、呼び出す評価ツールのコードに合わせて書いた部分が数行あります。元のライセンスは、[swallow-evaluation-instruct が MIT](https://github.com/llm-jp/swallow-evaluation-instruct/blob/main/LICENSE)、[BFCL が Apache 2.0](https://github.com/ShishirPatil/gorilla/blob/main/LICENSE) です。
+- モデル、評価ツール、ベンチマークは、このリポジトリに入っていません。スクリプトが配布元から落とすので、それぞれの利用条件に従ってください（AIME 2026 は非営利に限る、など）。
