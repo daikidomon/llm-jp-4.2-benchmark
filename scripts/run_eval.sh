@@ -7,7 +7,9 @@
 k=$1; T=$2; C=$3; shift 3; model "$k" || exit 1; PORT=${PORT:-8100}
 case $k in 4.2*) G="temperature:0.8,top_p:1.0" ;; *) G="temperature:0.6,top_p:0.95" ;; esac   # NII の公式評価と同じ。4.2 の top_k 64 は start.sh で渡している
 O=$OUT/le/$NAME; J=$CACHE/work/$k-$PORT; mkdir -p "$O" "$J/home"
-for d in datasets modules; do [ -d "$J/$d" ] || cp -r "$CACHE/questions/$d" "$J/$d"; done   # 問題は、先に読み込んだもの（prepare_data.py）の写しを使う
+for d in datasets modules; do   # 問題は、先に読み込んだもの（prepare_data.py）の写しを使う。種目を同時に始めても壊れないように、写し終わってから名前を付ける
+  [ -d "$J/$d" ] || { cp -r "$CACHE/questions/$d" "$J/$d.$$" && mv -T "$J/$d.$$" "$J/$d" 2>/dev/null; rm -rf "$J/$d.$$"; }
+done
 export HF_HUB_OFFLINE=1 HF_DATASETS_OFFLINE=1 HF_DATASETS_TRUST_REMOTE_CODE=1 HF_HUB_CACHE=$HF_HOME/hub HF_DATASETS_CACHE=$J/datasets HF_MODULES_CACHE=$J/modules
 export HOME=$J/home TMPDIR=$J LITELLM_CONCURRENT_CALLS=$C LITELLM_LOG=ERROR OPENAI_API_KEY=none
 s=$(date +%s)
